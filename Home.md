@@ -1,0 +1,4 @@
+SELAMAT DATANG DI WEBSITE RESMI SMA PLUS AR-RAUDHAH
+![LOGO SMA](https://user-images.githubusercontent.com/123343400/213962671-91af4288-e62e-4c00-b0e8-4e14592d92d4.png)
+
+
